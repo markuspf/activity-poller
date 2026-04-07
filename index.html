@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Monitor for ArangoDB Server</title>
+    <style>
+        .activity { border: 1px solid #ddd; padding: 10px; margin: 10px 0; border-radius: 4px; }
+        .error { color: red; }
+        .loading { color: #666; }
+    </style>
+    <script src="./renderjson.js"></script>
+</head>
+<body>
+    <h1>Activities On ArangoDB Server at localhost:8529</h1>
+    <button id="fetchBtn">Fetch Activities</button>
+    <button id="timerBtnOn">Continous Fetch On</button>
+    <button id="timerBtnOff">Continous Fetch Off</button>
+    
+    <div id="historyContainer"></div>
+    <select id="historyItems" name="historyItemsN" size=25 onchange="historyItemSelected()">
+    </select>
+    <div id="activitiesContainer"></div>
+ 
+
+    <div id="container"></div>
+    <script src="app.js"></script>
+</body>
+</html>
